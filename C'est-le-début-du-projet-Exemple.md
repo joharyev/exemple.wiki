@@ -1,0 +1,1 @@
+[qrtools](https://github.com/primetang/qrtools) outil de generation QR
